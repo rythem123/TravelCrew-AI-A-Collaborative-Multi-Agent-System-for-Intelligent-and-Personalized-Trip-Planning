@@ -7,7 +7,12 @@ authors = [
     { name = "Rythem", email = "rythemsharma21@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "airportsdata>=20261229",
+    "dotenv>=0.9.9",
+    "pycountry>=26.2.16",
+    "tavily>=1.1.0",
+]
 
 [project.scripts]
 travelcrew-ai-a-collaborative-multi-agent-system-for-intelligent-and-personalized-trip-planning = "travelcrew_ai_a_collaborative_multi_agent_system_for_intelligent_and_personalized_trip_planning:main"
